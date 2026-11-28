@@ -1,0 +1,22 @@
+name: validate
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Validate skill + command frontmatter
+        run: python3 validate.py
+      - name: Smoke-test installer
+        run: |
+          ./install.sh --dir "$RUNNER_TEMP/agent"
+          test "$(ls "$RUNNER_TEMP/agent/skills" | wc -l)" -eq 12
+          ./install.sh --dir "$RUNNER_TEMP/agent" | grep -q "0 installed"

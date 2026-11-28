@@ -1,0 +1,14 @@
+{
+  "name": "production-skills",
+  "description": "Production-grade full-stack skills for Claude Code and other SKILL.md-compatible agents",
+  "owner": {
+    "name": "CloudNinjaDev"
+  },
+  "plugins": [
+    {
+      "name": "production-skills",
+      "source": "./",
+      "description": "12 production skills + 11 expert slash commands for full-stack web development"
+    }
+  ]
+}

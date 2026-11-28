@@ -1,0 +1,13 @@
+{
+  "name": "production-skills",
+  "version": "1.0.0",
+  "description": "12 production-grade skills + 11 expert slash commands for full-stack web dev: Next.js, FastAPI, Spring Boot, PostgreSQL, AWS, Terraform, Stripe, security, testing, API design, docs, code review.",
+  "author": {
+    "name": "CloudNinjaDev",
+    "url": "https://github.com/CloudNinjaDev"
+  },
+  "homepage": "https://github.com/CloudNinjaDev/claude-code-production-skills",
+  "repository": "https://github.com/CloudNinjaDev/claude-code-production-skills",
+  "license": "MIT",
+  "keywords": ["skills", "nextjs", "fastapi", "spring-boot", "postgresql", "aws", "terraform", "stripe", "security", "testing"]
+}
